@@ -1,4 +1,4 @@
-# 🅿️ Simulation Parking Temps Réel — C
+# 🅿️ Simulation Parking Temps Réel : C
 
 Système de gestion de parking en temps réel développé en C pur. Gère l'entrée/sortie de véhicules, la répartition par niveaux, la tarification automatique et la génération de tickets imprimés.
 
@@ -61,4 +61,4 @@ gcc -Wall -Iinclude -o parking_sim src/main.c src/parking.c
 
 ## 👩‍💻 Auteure
 
-**Vanelle Stéphanie MANGOUA DJOUSSEU** — Recherche d'alternance en IA & Systèmes Embarqués
+**Vanelle Stéphanie MANGOUA DJOUSSEU** (recherche d'alternance en IA & Systèmes Embarqués)
